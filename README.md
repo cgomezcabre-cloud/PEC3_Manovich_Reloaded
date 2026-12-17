@@ -22,10 +22,6 @@ Ambos casos se examinarán desde la perspectiva teórica de Lev Manovich, con el
 
 ---
 
-## Caso 1. GTA VI: la hibridación de medios, lenguajes y experiencias en el videojuego contemporáneo
-
-*El videojuego como ecosistema digital de creación, simulación y expresión cultural.*
-
 
 ## Caso 1. GTA VI: la hibridación de medios, lenguajes y experiencias en el videojuego contemporáneo
 
@@ -107,11 +103,89 @@ La fotografía, el cine, la comunicación digital y la simulación social dejan 
 
 ---
 
+
 ## Caso 2. De la multimedia a la hibridación: la transformación de los espectáculos audiovisuales a través de U2 en Sphere
 
 *La integración de diferentes tecnologías y lenguajes audiovisuales en los eventos en directo.*
 
-**Ensayo pendiente de desarrollo.**
+### Una nueva manera de entender los espectáculos audiovisuales
+
+El 29 de septiembre de 2023, la banda U2 inauguró Sphere, en Las Vegas, con su espectáculo *U2:UV Achtung Baby Live at Sphere*. Esta producción planteaba una nueva forma de entender los conciertos mediante la integración de música en directo, imágenes generadas por ordenador, realización audiovisual, sonido inmersivo y arquitectura digital.
+
+Como profesional del sector audiovisual, considero especialmente interesante analizar cómo estas tecnologías han dejado de ser simples herramientas de apoyo para convertirse en elementos fundamentales de la experiencia artística.
+
+### De la multimedia a la hibridación del software
+
+
+![Concierto de U2 en Sphere](./u2-sphere.jpg)
+
+*Figura 4. Integración del espacio escénico y la superficie LED envolvente durante U2:UV Achtung Baby Live at Sphere (2023).*
+
+En un concierto convencional podemos encontrar música, iluminación, pantallas LED y contenidos audiovisuales funcionando simultáneamente. Sin embargo, la coexistencia de diferentes medios no implica necesariamente que exista una hibridación.
+
+Desde la perspectiva de Manovich (2013), la hibridación se produce cuando las técnicas y funcionalidades de diferentes medios se combinan mediante el software, dando lugar a nuevas posibilidades expresivas.
+
+En Sphere, las imágenes no se limitan a acompañar la música, sino que participan en la construcción del espacio escénico y de la narrativa del espectáculo. La arquitectura del recinto se convierte así en un soporte visual dinámico capaz de transformar la percepción del público.
+
+### El software como núcleo de la producción audiovisual
+
+
+![Hibridación audiovisual en Sphere](./u2-hibridacion.jpg)
+
+*Figura 5. Integración de contenidos audiovisuales y gráficos digitales durante el espectáculo de U2.*
+
+Uno de los elementos fundamentales de esta producción fue la utilización de 23 servidores multimedia Disguise GX 3, encargados de distribuir y sincronizar los contenidos visuales sobre una superficie LED envolvente con una resolución de 16K × 16K.
+
+Mediante el software Disguise Designer, los creadores pudieron previsualizar sus contenidos utilizando una representación tridimensional del recinto. Además, el motor gráfico Notch permitió procesar imágenes y generar efectos en tiempo real (Lampert-Gréaux, 2023).
+
+Un ejemplo especialmente representativo fue la integración de imágenes captadas por cámaras durante el concierto dentro de burbujas tridimensionales generadas digitalmente. Aquí encontramos una verdadera hibridación entre la realización televisiva, la composición audiovisual y los gráficos 3D.
+
+También podemos identificar el principio de variabilidad de los nuevos medios, ya que los contenidos podían adaptarse durante el espectáculo a posibles cambios en la interpretación musical.
+
+### La desaparición de los límites entre lo físico y lo digital
+
+
+![Recreación digital de Las Vegas](./u2-ilm.jpg)
+
+*Figura 6. Recreación digital de Las Vegas desarrollada por Industrial Light & Magic para U2:UV Achtung Baby Live at Sphere.*
+
+Industrial Light & Magic desarrolló una secuencia en la que Sphere parecía desaparecer, mostrando una recreación digital de Las Vegas que retrocedía en el tiempo hasta convertirse en un paisaje desértico (Industrial Light & Magic, s. f.).
+
+Otro ejemplo se produjo durante la canción *Tryin' to Throw Your Arms Around the World*, cuando el sistema de automatización TAIT Navigator permitió sincronizar una cuerda física con un globo virtual (TAIT, 2023).
+
+A estas posibilidades se suma el sistema de sonido de HOLOPLOT, diseñado para integrar la distribución sonora con las características arquitectónicas y visuales del recinto (HOLOPLOT, s. f.).
+
+Estos ejemplos muestran cómo el software permite combinar elementos físicos y digitales, transformando el escenario tradicional en un espacio inmersivo.
+
+### Conclusión
+
+Desde las gafas de Manovich, U2 en Sphere representa una evolución del concierto multimedia hacia un espectáculo híbrido en el que diferentes lenguajes artísticos y tecnológicos se integran mediante el software.
+
+Desde mi perspectiva profesional, lo más interesante no es únicamente el tamaño de las pantallas o la potencia de los equipos, sino la capacidad de conectar diferentes sistemas para generar una experiencia que no sería posible mediante cada medio de forma independiente.
+
+El software deja de ser una herramienta exclusivamente técnica para convertirse también en un instrumento de creación artística.
+
+### Recursos multimedia
+
+- [U2 - The Fly: actuación oficial en Sphere](https://www.youtube.com/watch?v=Gl7QyICa7EU)
+- [Behind U2's Residency at Sphere Las Vegas - Apple Music](https://www.youtube.com/watch?v=El-a0rbmAIA)
+- [Industrial Light & Magic: desarrollo de los efectos visuales](https://www.ilm.com/vfx/u2uv-achtung-baby-live/)
+- [TAIT: diseño e integración escénica del espectáculo](https://www.taittowers.com/work/u2-uv-achtung-baby-live-at-sphere)
+
+### Referencias bibliográficas del caso 2
+
+- HOLOPLOT. (s. f.). *Sphere, Las Vegas*. https://www.holoplot.com/case-studies/msg-sphere-case-study
+
+- Industrial Light & Magic. (s. f.). *U2:UV Achtung Baby Live at Sphere*. https://www.ilm.com/vfx/u2uv-achtung-baby-live/
+
+- Lampert-Gréaux, E. (2023, 2 de noviembre). *U2 At Sphere: Q&A With Peter Kirkup, disguise Solutions & Innovation Director*. Live Design. https://www.livedesignonline.com/concerts/u2-sphere-qa-peter-kirkup-disguise-solutions-innovation-director
+
+- Manovich, L. (2013). *El software toma el mando*. Editorial UOC. https://manovich.net/index.php/projects/software-takes-command
+
+- TAIT. (2023). *U2: UV Achtung Baby Live at Sphere*. https://www.taittowers.com/work/u2-uv-achtung-baby-live-at-sphere
+
+---
+
 
 ---
 
