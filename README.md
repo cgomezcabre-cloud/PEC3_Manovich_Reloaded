@@ -39,6 +39,11 @@ En *El software toma el mando*, Lev Manovich (2013) plantea cómo la incorporaci
 
 ### La fotografía como herramienta de creación virtual
 
+
+![Fotografía virtual en GTA VI](./gta-fotografia.jpg)
+
+*Figura 1. Experimentación fotográfica dentro de GTA VI. Captura propia del videojuego de Rockstar Games (2026).*
+
 Como aficionado y profesional de la fotografía y del mundo audiovisual, uno de los aspectos que más me ha llamado la atención durante mi experiencia con GTA VI es la posibilidad de trasladar conocimientos fotográficos a un entorno completamente virtual.
 
 Mediante su herramienta Photo Studio, el jugador puede modificar el encuadre, la posición de la cámara, la exposición y otros parámetros de la imagen (Anderson, 2026). Aunque no se captura luz real, se reproducen técnicas y procesos propios de la fotografía tradicional.
@@ -47,6 +52,11 @@ La hibridación se produce cuando estas herramientas se integran con el motor gr
 
 ### El teléfono móvil como medio dentro de otro medio
 
+
+![Teléfono móvil en GTA VI](./gta-movil.jpg)
+
+*Figura 2. Integración del teléfono móvil dentro del videojuego. Captura propia del videojuego de Rockstar Games (2026).*
+
 Otro ejemplo especialmente significativo es la incorporación del teléfono móvil. Este dispositivo no funciona simplemente como un menú de navegación, sino como un elemento integrado dentro del universo narrativo.
 
 Las llamadas, los mensajes, las redes sociales, la cámara y las aplicaciones interactúan entre sí y con los acontecimientos del videojuego (Webster, 2026b). Incluso la radio y los podcasts pueden escucharse mediante los auriculares virtuales de los personajes (Rockstar Games, 2026).
@@ -54,6 +64,11 @@ Las llamadas, los mensajes, las redes sociales, la cámara y las aplicaciones in
 Desde las gafas de Manovich, encontramos una hibridación entre el videojuego, los sistemas de comunicación digital y los medios sonoros. El software reproduce prácticas habituales de nuestra sociedad y las convierte en herramientas funcionales dentro de la experiencia interactiva.
 
 ### Las relaciones personales y el efecto mariposa narrativo
+
+
+![Relación entre Jason y Lucia](./gta-relaciones.jpg)
+
+*Figura 3. Interacción entre los protagonistas de GTA VI. Captura propia del videojuego de Rockstar Games (2026).*
 
 Durante mi experiencia como jugador, también me ha sorprendido la importancia que adquiere la relación sentimental entre Jason y Lucia. Acciones aparentemente insignificantes, como realizar una llamada, cogerse de la mano o dedicar tiempo a la pareja, pueden contribuir a modificar su relación.
 
