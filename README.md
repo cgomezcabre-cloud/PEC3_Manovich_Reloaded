@@ -191,8 +191,3 @@ El software deja de ser una herramienta exclusivamente técnica para convertirse
 ---
 
 
----
-
-## Referencias y recursos
-
-*Apartado pendiente de completar durante la investigación.*
