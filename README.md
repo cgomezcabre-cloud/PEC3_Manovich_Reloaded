@@ -117,7 +117,7 @@ Como profesional del sector audiovisual, considero especialmente interesante ana
 ### De la multimedia a la hibridación del software
 
 
-![Concierto de U2 en Sphere](./u2-sphere.jpg)
+![Concierto de U2 en Sphere](./Screenshot 2026-12-17 at 22.54.56.png)
 
 *Figura 4. Integración del espacio escénico y la superficie LED envolvente durante U2:UV Achtung Baby Live at Sphere (2023).*
 
