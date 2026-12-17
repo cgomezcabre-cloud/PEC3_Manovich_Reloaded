@@ -117,10 +117,13 @@ Como profesional del sector audiovisual, considero especialmente interesante ana
 ### De la multimedia a la hibridación del software
 
 
-![Concierto de U2 en Sphere](./Screenshot 2026-12-17 at 22.54.56.png)
 
+![Concierto de U2 en Sphere](./Screenshot%202026-12-17%20at%2022.54.56.png)
 
 *Figura 4. Integración del espacio escénico y la superficie LED envolvente durante U2:UV Achtung Baby Live at Sphere (2023).*
+
+
+
 
 En un concierto convencional podemos encontrar música, iluminación, pantallas LED y contenidos audiovisuales funcionando simultáneamente. Sin embargo, la coexistencia de diferentes medios no implica necesariamente que exista una hibridación.
 
